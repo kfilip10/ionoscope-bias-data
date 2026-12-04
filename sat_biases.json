@@ -1,0 +1,891 @@
+{
+  "schema_version": 1,
+  "table_id": "CAS-2026-11-24_2026-11-30-n7",
+  "generated_utc": "2026-12-04T01:43:46Z",
+  "source": {
+    "provider": "CAS (Chinese Academy of Sciences) multi-GNSS DCB, rapid daily",
+    "base_url": "https://data.bdsmart.cn/pub/product/bias",
+    "files": [
+      "https://data.bdsmart.cn/pub/product/bias/2026/CAS0MGXRAP_20263340000_01D_01D_DCB.BSX.gz",
+      "https://data.bdsmart.cn/pub/product/bias/2026/CAS0MGXRAP_20263330000_01D_01D_DCB.BSX.gz",
+      "https://data.bdsmart.cn/pub/product/bias/2026/CAS0MGXRAP_20263320000_01D_01D_DCB.BSX.gz",
+      "https://data.bdsmart.cn/pub/product/bias/2026/CAS0MGXRAP_20263310000_01D_01D_DCB.BSX.gz",
+      "https://data.bdsmart.cn/pub/product/bias/2026/CAS0MGXRAP_20263300000_01D_01D_DCB.BSX.gz",
+      "https://data.bdsmart.cn/pub/product/bias/2026/CAS0MGXRAP_20263290000_01D_01D_DCB.BSX.gz",
+      "https://data.bdsmart.cn/pub/product/bias/2026/CAS0MGXRAP_20263280000_01D_01D_DCB.BSX.gz"
+    ]
+  },
+  "data_start": "2026-11-24",
+  "data_end": "2026-11-30",
+  "convention": {
+    "dsb": "dsb_ns = DSB(OBS1 - OBS2) as published in Bias-SINEX, nanoseconds",
+    "correction": "correction_ns = sign * dsb_ns = satellite contribution to the (L5 - L1) code delay",
+    "apply": "corrected_delay_ns = raw_delay_ns - correction_ns - receiver_bias_ns",
+    "sign": -1,
+    "tecu_per_ns": 2.3275,
+    "primary_pair": "C1C-C5Q"
+  },
+  "satellites": [
+    {
+      "prn": "E02",
+      "constellation": "GALILEO",
+      "svid": 2,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 0.863,
+          "correction_ns": -0.863,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0349,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E03",
+      "constellation": "GALILEO",
+      "svid": 3,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -2.405,
+          "correction_ns": 2.405,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0751,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E04",
+      "constellation": "GALILEO",
+      "svid": 4,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 2.717,
+          "correction_ns": -2.717,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0786,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E05",
+      "constellation": "GALILEO",
+      "svid": 5,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -2.479,
+          "correction_ns": 2.479,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.1306,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E06",
+      "constellation": "GALILEO",
+      "svid": 6,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -2.455,
+          "correction_ns": 2.455,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0625,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E07",
+      "constellation": "GALILEO",
+      "svid": 7,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.012,
+          "correction_ns": 4.012,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0672,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E08",
+      "constellation": "GALILEO",
+      "svid": 8,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 2.921,
+          "correction_ns": -2.921,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0459,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E09",
+      "constellation": "GALILEO",
+      "svid": 9,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -1.146,
+          "correction_ns": 1.146,
+          "formal_std_ns": 0.028,
+          "day_spread_ns": 0.0653,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E10",
+      "constellation": "GALILEO",
+      "svid": 10,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -0.008,
+          "correction_ns": 0.008,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0526,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E11",
+      "constellation": "GALILEO",
+      "svid": 11,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 10.755,
+          "correction_ns": -10.755,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0656,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E12",
+      "constellation": "GALILEO",
+      "svid": 12,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 8.324,
+          "correction_ns": -8.324,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0768,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E13",
+      "constellation": "GALILEO",
+      "svid": 13,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.105,
+          "correction_ns": 4.105,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0749,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E14",
+      "constellation": "GALILEO",
+      "svid": 14,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 1.393,
+          "correction_ns": -1.393,
+          "formal_std_ns": 0.029,
+          "day_spread_ns": 0.0722,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E15",
+      "constellation": "GALILEO",
+      "svid": 15,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.763,
+          "correction_ns": 4.763,
+          "formal_std_ns": 0.023,
+          "day_spread_ns": 0.0546,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E16",
+      "constellation": "GALILEO",
+      "svid": 16,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 2.171,
+          "correction_ns": -2.171,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0877,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E18",
+      "constellation": "GALILEO",
+      "svid": 18,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 1.367,
+          "correction_ns": -1.367,
+          "formal_std_ns": 0.0285,
+          "day_spread_ns": 0.1252,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E19",
+      "constellation": "GALILEO",
+      "svid": 19,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 2.929,
+          "correction_ns": -2.929,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0896,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E21",
+      "constellation": "GALILEO",
+      "svid": 21,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -1.595,
+          "correction_ns": 1.595,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0913,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E23",
+      "constellation": "GALILEO",
+      "svid": 23,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -1.29,
+          "correction_ns": 1.29,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0787,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E25",
+      "constellation": "GALILEO",
+      "svid": 25,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -2.657,
+          "correction_ns": 2.657,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0904,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E26",
+      "constellation": "GALILEO",
+      "svid": 26,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 3.387,
+          "correction_ns": -3.387,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0899,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E27",
+      "constellation": "GALILEO",
+      "svid": 27,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -1.473,
+          "correction_ns": 1.473,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.1382,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E28",
+      "constellation": "GALILEO",
+      "svid": 28,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -1.241,
+          "correction_ns": 1.241,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0703,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E29",
+      "constellation": "GALILEO",
+      "svid": 29,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 2.277,
+          "correction_ns": -2.277,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0493,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E30",
+      "constellation": "GALILEO",
+      "svid": 30,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -1.496,
+          "correction_ns": 1.496,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0842,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E31",
+      "constellation": "GALILEO",
+      "svid": 31,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -3.661,
+          "correction_ns": 3.661,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.072,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E32",
+      "constellation": "GALILEO",
+      "svid": 32,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 0.326,
+          "correction_ns": -0.326,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0568,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E33",
+      "constellation": "GALILEO",
+      "svid": 33,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 2.762,
+          "correction_ns": -2.762,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0761,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E34",
+      "constellation": "GALILEO",
+      "svid": 34,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -3.109,
+          "correction_ns": 3.109,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0432,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "E36",
+      "constellation": "GALILEO",
+      "svid": 36,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.322,
+          "correction_ns": 4.322,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0522,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G01",
+      "constellation": "GPS",
+      "svid": 1,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -3.809,
+          "correction_ns": 3.809,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0505,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -3.567,
+          "correction_ns": 3.567,
+          "formal_std_ns": 0.041,
+          "day_spread_ns": 0.0625,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G03",
+      "constellation": "GPS",
+      "svid": 3,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 2.018,
+          "correction_ns": -2.018,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0626,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 0.412,
+          "correction_ns": -0.412,
+          "formal_std_ns": 0.0405,
+          "day_spread_ns": 0.0636,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G04",
+      "constellation": "GPS",
+      "svid": 4,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.848,
+          "correction_ns": 4.848,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0449,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -4.16,
+          "correction_ns": 4.16,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0631,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G06",
+      "constellation": "GPS",
+      "svid": 6,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -0.509,
+          "correction_ns": 0.509,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0631,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -0.156,
+          "correction_ns": 0.156,
+          "formal_std_ns": 0.0405,
+          "day_spread_ns": 0.0545,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G08",
+      "constellation": "GPS",
+      "svid": 8,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 5.307,
+          "correction_ns": -5.307,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0746,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 5.077,
+          "correction_ns": -5.077,
+          "formal_std_ns": 0.043,
+          "day_spread_ns": 0.0929,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G09",
+      "constellation": "GPS",
+      "svid": 9,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 3.347,
+          "correction_ns": -3.347,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0224,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 2.894,
+          "correction_ns": -2.894,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0361,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G10",
+      "constellation": "GPS",
+      "svid": 10,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 9.034,
+          "correction_ns": -9.034,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.01,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 9.067,
+          "correction_ns": -9.067,
+          "formal_std_ns": 0.0405,
+          "day_spread_ns": 0.0343,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G11",
+      "constellation": "GPS",
+      "svid": 11,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -3.796,
+          "correction_ns": 3.796,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.05,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -3.421,
+          "correction_ns": 3.421,
+          "formal_std_ns": 0.0405,
+          "day_spread_ns": 0.029,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G13",
+      "constellation": "GPS",
+      "svid": 13,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -2.901,
+          "correction_ns": 2.901,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0513,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -2.548,
+          "correction_ns": 2.548,
+          "formal_std_ns": 0.042,
+          "day_spread_ns": 0.0478,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G14",
+      "constellation": "GPS",
+      "svid": 14,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.702,
+          "correction_ns": 4.702,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0728,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -4.459,
+          "correction_ns": 4.459,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0383,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G18",
+      "constellation": "GPS",
+      "svid": 18,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.475,
+          "correction_ns": 4.475,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0355,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -3.967,
+          "correction_ns": 3.967,
+          "formal_std_ns": 0.0405,
+          "day_spread_ns": 0.0342,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G20",
+      "constellation": "GPS",
+      "svid": 20,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -1.754,
+          "correction_ns": 1.754,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0602,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -1.401,
+          "correction_ns": 1.401,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0321,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G21",
+      "constellation": "GPS",
+      "svid": 21,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -3.672,
+          "correction_ns": 3.672,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0639,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -3.619,
+          "correction_ns": 3.619,
+          "formal_std_ns": 0.0405,
+          "day_spread_ns": 0.0487,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G23",
+      "constellation": "GPS",
+      "svid": 23,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.286,
+          "correction_ns": 4.286,
+          "formal_std_ns": 0.0235,
+          "day_spread_ns": 0.0455,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -3.876,
+          "correction_ns": 3.876,
+          "formal_std_ns": 0.0405,
+          "day_spread_ns": 0.0268,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G24",
+      "constellation": "GPS",
+      "svid": 24,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 0.975,
+          "correction_ns": -0.975,
+          "formal_std_ns": 0.025,
+          "day_spread_ns": 0.0436,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 0.693,
+          "correction_ns": -0.693,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0327,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G25",
+      "constellation": "GPS",
+      "svid": 25,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 0.06,
+          "correction_ns": -0.06,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0485,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -0.81,
+          "correction_ns": 0.81,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0866,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G26",
+      "constellation": "GPS",
+      "svid": 26,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 4.185,
+          "correction_ns": -4.185,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0724,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 4.041,
+          "correction_ns": -4.041,
+          "formal_std_ns": 0.041,
+          "day_spread_ns": 0.0818,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G27",
+      "constellation": "GPS",
+      "svid": 27,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 4.674,
+          "correction_ns": -4.674,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0369,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 5.142,
+          "correction_ns": -5.142,
+          "formal_std_ns": 0.0425,
+          "day_spread_ns": 0.0634,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G28",
+      "constellation": "GPS",
+      "svid": 28,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": -4.715,
+          "correction_ns": 4.715,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0385,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": -4.392,
+          "correction_ns": 4.392,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0884,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G30",
+      "constellation": "GPS",
+      "svid": 30,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 2.65,
+          "correction_ns": -2.65,
+          "formal_std_ns": 0.0245,
+          "day_spread_ns": 0.0355,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 2.128,
+          "correction_ns": -2.128,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0581,
+          "n_days": 7
+        }
+      }
+    },
+    {
+      "prn": "G32",
+      "constellation": "GPS",
+      "svid": 32,
+      "pairs": {
+        "C1C-C5Q": {
+          "dsb_ns": 7.145,
+          "correction_ns": -7.145,
+          "formal_std_ns": 0.024,
+          "day_spread_ns": 0.0213,
+          "n_days": 7
+        },
+        "C1C-C5X": {
+          "dsb_ns": 6.994,
+          "correction_ns": -6.994,
+          "formal_std_ns": 0.0415,
+          "day_spread_ns": 0.0475,
+          "n_days": 7
+        }
+      }
+    }
+  ]
+}
